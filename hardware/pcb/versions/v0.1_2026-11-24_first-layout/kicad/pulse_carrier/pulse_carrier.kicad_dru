@@ -1,0 +1,40 @@
+(version 1)
+# PCB Train prototype service constraints (hard limits) - see hardware/verification/pcbtrain-rules.md
+# Hard limits from the brief: track 0.2, clearance 0.2, drill 0.5-6.5 mm, all holes plated,
+# no internal cut-outs, 2.0 mm router for the outline.
+# Project preferences (stricter): track >= 0.3, clearance >= 0.3, drill >= 0.6.
+
+(rule "PCBTrain min drill (preferred 0.6)"
+	(constraint hole_size (min 0.6mm) (max 6.5mm)))
+
+(rule "PCBTrain min track (preferred 0.3)"
+	(constraint track_width (min 0.3mm)))
+
+(rule "PCBTrain copper clearance (preferred 0.3)"
+	(condition "A.Type != 'Zone' && B.Type != 'Zone'")
+	(constraint clearance (min 0.3mm)))
+
+(rule "Zone clearance"
+	(condition "A.Type == 'Zone' || B.Type == 'Zone'")
+	(constraint clearance (min 0.4mm)))
+
+(rule "Copper to board edge (2.0 mm router, single pass)"
+	(constraint edge_clearance (min 0.5mm)))
+
+(rule "Annular ring"
+	(constraint annular_width (min 0.25mm)))
+
+(rule "Hole to hole"
+	(constraint hole_to_hole (min 0.5mm)))
+
+(rule "SW1 library footprint internal pad gap"
+	# C&K OS102011MS2Q mounting tabs sit 0.25 mm from the switch pins in the KiCad library footprint,
+	# matching the manufacturer land pattern. 0.25 mm is above PCB Train's 0.20 mm hard limit.
+	(condition "A.intersectsCourtyard('SW1') && B.intersectsCourtyard('SW1') && A.Type == 'Pad' && B.Type == 'Pad'")
+	(constraint clearance (min 0.25mm)))
+
+(rule "Power tracks"
+	# nominal 0.6 mm (net class), never narrower than 0.5 mm: >1 A at 10 C rise on 1 oz outer copper
+	# (IPC-2221) against an expected peripheral load of ~0.4 A
+	(condition "A.NetClass == 'Power'")
+	(constraint track_width (min 0.5mm)))

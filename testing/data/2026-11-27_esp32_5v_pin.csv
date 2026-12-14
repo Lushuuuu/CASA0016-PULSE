@@ -1,0 +1,4 @@
+date,board,condition,measured_point,reference,value_V,instrument,notes
+2026-11-27,Diymore ESP32-S3-DevKitC-1 N16R8 #1,USB-C connected; nothing else attached,5V pin,GND,0.14,handheld multimeter (DC V),IN-OUT solder jumper open (as delivered)
+2026-11-27,Diymore ESP32-S3-DevKitC-1 N16R8 #1,USB-C connected; nothing else attached,3V3 pin,GND,3.3,handheld multimeter (DC V),confirms meter setup and on-board 3.3 V regulator OK
+2026-11-27,Diymore ESP32-S3-DevKitC-1 N16R8 #1,USB-C connected; nothing else attached; after bridging IN-OUT,5V pin (silk "5Vin"),GND,4.83,handheld multimeter (DC V),IN-OUT solder jumper bridged by user 27 Nov 2026; continuity check 5V-GND (USB unplugged): no beep; meter showed a non-zero resistance reading (value not recorded) = no short

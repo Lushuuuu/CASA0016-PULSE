@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "PULSE")(type "KiCad")(uri "${KIPRJMOD}/../../libraries/PULSE.kicad_sym")(options "")(descr "PULSE project symbols"))
+)

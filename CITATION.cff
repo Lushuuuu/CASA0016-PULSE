@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or build on PULSE, please cite it as below."
+title: "PULSE: a camera-free people sensor with two 24 GHz radars"
+authors:
+  - family-names: Turea
+    given-names: Luca
+    affiliation: "UCL Centre for Advanced Spatial Analysis (CASA)"
+date-released: 2026-12-14
+version: "1.0"
+license: MIT
+keywords:
+  - mmWave radar
+  - HLK-LD2450
+  - HLK-LD2412
+  - ESP32-S3
+  - occupancy sensing
+  - privacy
+  - KiCad
+  - CadQuery

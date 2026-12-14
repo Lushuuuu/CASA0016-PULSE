@@ -1,0 +1,10 @@
+** Drc report for pulse_carrier.kicad_pcb **
+** Created on 2026-11-25T00:20:53+0000 **
+
+** Found 0 DRC violations **
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

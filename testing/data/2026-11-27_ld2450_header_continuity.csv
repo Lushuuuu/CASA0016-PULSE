@@ -1,0 +1,5 @@
+date,part,from,to,result,instrument,notes
+2026-11-27,HLK-LD2450 (V1.1 board),2x4 header RX,white socket RX leg,beep (continuous),multimeter continuity,unpowered
+2026-11-27,HLK-LD2450 (V1.1 board),2x4 header TX,white socket TX leg,beep (continuous),multimeter continuity,unpowered
+2026-11-27,HLK-LD2450 (V1.1 board),2x4 header 5V,white socket 5V leg,beep (continuous),multimeter continuity,unpowered
+2026-11-27,HLK-LD2450 (V1.1 board),2x4 header GND,white socket GND leg,beep (continuous),multimeter continuity,unpowered

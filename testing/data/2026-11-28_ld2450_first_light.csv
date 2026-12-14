@@ -1,0 +1,2 @@
+date,part,test,result,source,notes
+2026-11-28,HLK-LD2450 (V1.1) on breadboard/direct wires,UART data received by ESP32 #1 with ld2450_test.ino (GPIO16 RX / GPIO15 TX at 256000),pass,user report ("its reading"),no output log saved yet

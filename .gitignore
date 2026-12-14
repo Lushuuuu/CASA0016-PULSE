@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.kicad_prl
+*-backups/
+fp-info-cache
+build/
+# test runs stay on the laptop until they are deliberately added to testing/results/
+tools/test_analysis/runs/
+tools/test_analysis/results.csv
+tools/test_analysis/results.png
+tools/fusion_sim/fusion_sim

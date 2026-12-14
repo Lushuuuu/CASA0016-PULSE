@@ -1,0 +1,2 @@
+date,board,measurement,value_mm,instrument,notes
+2026-11-27,Diymore ESP32-S3-DevKitC-1 N16R8 #1,distance between the two pin rows,25 (approx.),user measurement (ruler/caliper; method not stated),candidates 22.86 vs 25.40 mm differ by 2.5 mm; any edge-to-edge method gives 22.2-23.5 mm for 22.86 spacing; so ~25 mm = 25.40 mm spacing -> carrier U1 row B

@@ -1,0 +1,40 @@
+(version 1)
+# Conservative manufacturing baseline for UK quick-turn 2-layer fabs (Daleba, Wrekin, GSPK; PCB Train
+# compatible). Every rule is at or above the strictest published limit we have seen (PCB Train:
+# track/gap 0.2 mm, drill 0.5-6.5 mm, all holes plated, no internal cut-outs, 2.0 mm router).
+# Project preferences (stricter): track >= 0.3, clearance >= 0.3, drill >= 0.6.
+
+(rule "Min drill (preferred 0.6)"
+	(constraint hole_size (min 0.6mm) (max 6.5mm)))
+
+(rule "Min track (preferred 0.3)"
+	(constraint track_width (min 0.3mm)))
+
+(rule "Copper clearance (preferred 0.3)"
+	(condition "A.Type != 'Zone' && B.Type != 'Zone'")
+	(constraint clearance (min 0.3mm)))
+
+(rule "Zone clearance"
+	(condition "A.Type == 'Zone' || B.Type == 'Zone'")
+	(constraint clearance (min 0.4mm)))
+
+(rule "Copper to board edge (2.0 mm router, single pass)"
+	(constraint edge_clearance (min 0.5mm)))
+
+(rule "Annular ring"
+	(constraint annular_width (min 0.25mm)))
+
+(rule "Hole to hole"
+	(constraint hole_to_hole (min 0.5mm)))
+
+(rule "SW1 library footprint internal pad gap"
+	# C&K OS102011MS2Q mounting tabs sit 0.25 mm from the switch pins in the KiCad library footprint,
+	# matching the manufacturer land pattern. 0.25 mm exceeds every candidate fab's minimum (<= 0.20 mm).
+	(condition "A.intersectsCourtyard('SW1') && B.intersectsCourtyard('SW1') && A.Type == 'Pad' && B.Type == 'Pad'")
+	(constraint clearance (min 0.25mm)))
+
+(rule "Power tracks"
+	# nominal 0.6 mm (net class), never narrower than 0.5 mm: >1 A at 10 C rise on 1 oz outer copper
+	# (IPC-2221) against an expected peripheral load of ~0.4 A
+	(condition "A.NetClass == 'Power'")
+	(constraint track_width (min 0.5mm)))

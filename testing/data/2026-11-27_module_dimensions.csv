@@ -1,0 +1,10 @@
+date,part,measurement,value_mm,instrument,notes
+2026-11-27,Hailege 2.8in ILI9341 (red V1.2),PCB outline,86 x 50,ruler (user),user confirmed "about 86 x 50"
+2026-11-27,Hailege 2.8in ILI9341 (red V1.2),corner hole diameter,~3 (confirmed by user),ruler (user),corner holes are NOT symmetric left/right (user); photo estimate: holes at the 14-pin-header end sit much further from the short edge than at the SD end
+2026-11-27,Hailege 2.8in ILI9341 (red V1.2),corner holes centre-to-centre along long side,76,ruler (user),"user reported 7.6 cm; photo estimate ~75.6 mm, consistent"
+2026-11-27,Hailege 2.8in ILI9341 (red V1.2),corner holes centre-to-centre along short side,44,ruler (user),user reported about 44 mm
+2026-11-27,Hailege 2.8in ILI9341 (red V1.2),VCC pin offset from top-right (header-end) hole centre,~5 along long side / ~6 across,ruler (user),"user: seems about right; photo estimate 5.2 / 5.8; if header and holes are centred on the 50 mm side the across value is 5.49 (25 - 3 - 6.5*2.54)"
+2026-11-27,Hailege 2.8in ILI9341 (red V1.2),14-pin header: red PCB surface to pin tips,~8.5,ruler (user),user confirmed about 8.5 mm (2.5 mm plastic + ~6 mm mating pin assumed)
+2026-11-27,HLK-LD2450 (V1.1 board),2x4 header 5V pin (top-left) to right edge / top edge (chip side up; white socket on left),~5 / ~4,ruler (user),"photo estimate was ~6 / ~2.5; user measurement used. Module hangs only from this header, so a 0.5 mm error only shifts the module outline; keep generous clearance around it"
+2026-11-27,INA219 breakout (blue; silk "INA219 DC Current Monitor"; Adafruit-style layout),outline (estimated from photo with ruler),~26 x ~23,photo + ruler,"1x6 header fitted (plastic on the text side); 2 unpopulated terminal holes; 4 corner holes; pin labels not on this side"
+2026-11-27,INA219 breakout,header pin labels (left to right; text side up),"Vcc, Gnd, Scl, Sda, Vin-, Vin+",photo,"shunt marked R100; A0 address pads appear solder-bridged (0x41?) - confirm by I2C scan"

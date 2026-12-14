@@ -1,0 +1,9 @@
+A still person in front (60 s)                 present  70s, placed  69s ( 99%), noticed  99%, wrong count  2s, false people  1s, false 2412-only  0s, IDs 1, holds 3, regains 3, merges 0, splits ignored 10
+B empty room + LD2450 reflection               present   0s, placed   0s (100%), noticed 100%, wrong count 20s, false people 20s, false 2412-only  0s, IDs 1, holds 0, regains 0, merges 0, splits ignored 0
+B2 same, after 'learn the room' at 10 s        present   0s, placed   0s (100%), noticed 100%, wrong count 16s, false people 16s, false 2412-only  0s, IDs 1, holds 0, regains 0, merges 0, splits ignored 0
+C two people walking, crossing                 present  53s, placed  52s ( 98%), noticed  98%, wrong count  2s, false people  0s, false 2412-only  0s, IDs 3, holds 0, regains 0, merges 0, splits ignored 64
+D still person present at start, LD2450 blind  present  54s, placed   0s (  0%), noticed 100%, wrong count 54s, false people  0s, false 2412-only  0s, IDs 0, holds 0, regains 0, merges 0, splits ignored 0
+E person walking, device moved at 20-22 s      present  34s, placed  34s (100%), noticed 100%, wrong count  0s, false people  0s, false 2412-only  0s, IDs 1, holds 5, regains 4, merges 0, splits ignored 1
+F still person 3 min at 2.5 m                  present 193s, placed 192s ( 99%), noticed  99%, wrong count  1s, false people  0s, false 2412-only  0s, IDs 1, holds 3, regains 2, merges 0, splits ignored 4
+A0 as A, LD2450 alone (no fusion, like v3)     present  70s, placed  15s ( 21%), noticed  21%, wrong count 58s, false people  1s, false 2412-only  0s, IDs 5, holds 0, regains 0, merges 0, splits ignored 6
+H as A, LD2412 without gate energies           present  70s, placed  69s ( 99%), noticed  99%, wrong count  3s, false people  1s, false 2412-only  0s, IDs 2, holds 3, regains 3, merges 0, splits ignored 13
