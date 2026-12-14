@@ -6,6 +6,29 @@ The electronics are off-the-shelf modules on a custom carrier PCB. The carrier w
 <img src="../docs/images/pulse_carrier_top.png" width="45%" alt="Carrier PCB, front"> <img src="../docs/images/pulse_carrier_bottom.png" width="45%" alt="Carrier PCB, back">
 </p>
 
+## Schematic
+
+**Simplified schematic** (every connection on the board as built, one wire per signal; also as [PDF](../docs/images/schematic/pulse_simplified_schematic.pdf) and [SVG](../docs/images/schematic/pulse_simplified_schematic.svg)):
+
+[![Simplified PULSE schematic: ESP32-S3 with the display, buttons, LD2450, LD2412 and INA219, and the power path](../docs/images/schematic/pulse_simplified_schematic.png)](../docs/images/schematic/pulse_simplified_schematic.png)
+
+<sub>Drawn by [`make_simplified_schematic.py`](../docs/images/schematic/make_simplified_schematic.py) from the KiCad netlist and the build notes.</sub>
+
+**Full KiCad schematic:**
+
+[![Carrier PCB v0.2 schematic: ESP32-S3, both radars, INA219, display and buttons](../docs/images/schematic/pulse_carrier_v0.2_schematic.png)](../docs/images/schematic/pulse_carrier_v0.2_schematic.png)
+
+<sub>The schematic of the board as ordered (KiCad 9, exported 28 Nov 2026; click to enlarge, or open the [PDF](pcb/kicad/outputs/pulse_carrier_schematic.pdf)). Two notes printed on the sheet were not updated before ordering: the title block still says "preliminary", and design note 5 still calls J4 a placeholder, although J4 had been redrawn from the LD2412 seller's drawing.</sub>
+
+| Block | Connects |
+|---|---|
+| [ESP32-S3 DevKitC-1](../docs/images/schematic/mcu_esp32.png) | Plugs in on the back; powers everything from its USB 5 V pin |
+| [LD2450 and LD2412 radars](../docs/images/schematic/radars_ld2450_ld2412.png) | LD2450 on J5: 5 V, GND, UART to GPIO15/16. LD2412 on J4: 5 V, GND, UART to GPIO17/18, OUT to GPIO8 |
+| [INA219 and I²C](../docs/images/schematic/ina219_i2c.png) | In series between +5V and +5V_MEAS, so it measures both radars and the display; I²C on GPIO41/42 |
+| [ILI9341 display](../docs/images/schematic/display_ili9341.png) | SPI on GPIO9 to 14, touch CS on GPIO47; JP5 selects the backlight, JP6 the shared MISO |
+| [5 V rail](../docs/images/schematic/power_5v_rail.png) | Bulk and decoupling capacitors |
+| [Buttons](../docs/images/schematic/buttons.png) | GPIO4 to 7, active low |
+
 ## The current board: carrier v0.2
 
 | | |
